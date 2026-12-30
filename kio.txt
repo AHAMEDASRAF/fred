@@ -1,6 +1,10 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 name="asraf"
 =======
 name="askar"
 >>>>>>> one
+=======
+name="askar"
+>>>>>>> 239181c56a6328a0c64f5a42fae1dea6234c08ab
 print(name)
