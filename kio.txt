@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 name="asraf"
+=======
+name="askar"
+>>>>>>> one
 print(name)
