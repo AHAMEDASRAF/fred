@@ -1,2 +1,2 @@
-name="slano"
-city="stereo"
+name="sparo"
+city="slatan"
